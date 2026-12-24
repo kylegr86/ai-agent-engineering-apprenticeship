@@ -1,0 +1,83 @@
+1. What is Python?
+Your answer: Python is a programming language that allows us to interact with the command prompt.
+Mostly correct
+A more complete definition:
+
+Python is a programming language that allows us to give instructions to computers. We can use it to build applications, websites, automate tasks, analyze information, and create AI agents.
+
+The command prompt is simply one place where we can run Python programs.
+2. What does print() do?
+Your answer: The print command shows what we write after running the command.
+Correct
+Exactly! print() displays information in the terminal.
+
+For example:
+print("Hello World")
+
+
+Output:
+Hello World
+
+
+3. What is a variable?
+Your answer: A variable is a function that allows us to store information.
+Needs a small correction
+A variable is not a function.
+
+A variable is a named container that stores information.
+
+Example:
+name = "Alex"
+age = 30
+
+
+Here:
+- name is a variable containing text.
+- age is a variable containing a number.
+Think of variables as labeled storage containers.
+4. What does input() do?
+Your answer: Input is a function that allows us to choose different operations.
+Partially correct
+You're describing how we used it in our calculator.
+
+More generally, input() allows a Python program to ask the user for information and receive a response.
+
+Example:
+name = input("What is your name? ")
+
+
+The user can enter their name, and Python stores the response in the name variable.
+5. What is the difference between a string and a number?
+Your answer: A string is a lot of choices that we choose from and a number is just a number.
+Let's strengthen this one
+A string is text. It can contain letters, numbers, spaces, and symbols.
+
+A number represents a numeric value that Python can use in calculations.
+
+For example:
+age = "30"
+
+
+This is a string because it's inside quotation marks.
+age = 30
+
+
+This is an integer because it's a whole number.
+
+Here's an important distinction:
+print("10" + "5")
+
+
+Output:
+105
+
+
+But:
+print(10 + 5)
+
+
+Output:
+15
+
+
+That's why understanding data types is so important in programming!
