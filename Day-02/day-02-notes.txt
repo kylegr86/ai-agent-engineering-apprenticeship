@@ -1,0 +1,101 @@
+# Day 2 - Python Variables and Data Types
+
+## What I Learned
+
+Today I learned about Python variables, data types, and type conversion.
+
+### 1. Variables
+A variable is a named place used to store information.
+
+Example:
+```python
+name = "David"
+age = 34
+```
+
+### 2. Python Data Types
+
+- `str`: Stores text.
+- `int`: Stores whole numbers.
+- `float`: Stores decimal numbers.
+- `bool`: Stores True or False values.
+
+### 3. User Input
+
+The `input()` function collects information from the user.
+
+Important: Python automatically treats information from `input()` as a string.
+
+Example:
+```python
+name = input("What is your name? ")
+```
+
+### 4. Type Conversion
+
+- `str()` converts a value into text.
+- `int()` converts a value into a whole number.
+- `float()` converts a value into a decimal number.
+- `bool()` converts a value into True or False.
+
+### 5. Checking Data Types
+
+The `type()` function tells us the data type of a variable.
+
+Example:
+```python
+age = 34
+print(type(age))
+```
+
+### 6. F-Strings
+
+F-strings allow us to insert variables and calculations directly into text.
+
+Example:
+```python
+name = "David"
+print(f"Hello, {name}!")
+```
+
+### 7. Important Lesson
+
+Python cannot directly add a string and an integer.
+
+Example:
+```python
+age = "34"
+print(age + 10)
+```
+
+This produces a TypeError.
+
+To perform calculations, convert the input into an integer:
+
+```python
+age = int(input("How old are you? "))
+print(age + 10)
+```
+
+## Projects Completed
+
+1. Personal Information Program
+2. Type Conversion Practice
+3. Float Conversion Practice
+4. Personal Calculator
+
+## What I Understand
+
+- Variables store information.
+- `input()` receives information as text.
+- `int()` converts values into integers.
+- `float()` converts values into decimal numbers.
+- `type()` identifies data types.
+- F-strings make displaying information easier.
+- Data types determine how Python handles information.
+
+## Day 2 Status
+
+COMPLETED
+
+Next: Day 3 - Strings, Text Manipulation, and User Input.
